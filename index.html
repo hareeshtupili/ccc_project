@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Voyagr — AI Optimal Travel Planner</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✈</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Syne:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+
+<div id="loader" class="loader-screen">
+  <div class="loader-content">
+    <div class="loader-plane">✈</div>
+    <div class="loader-text">Voyagr</div>
+    <div class="loader-bar"><div class="loader-fill"></div></div>
+    <div class="loader-sub">Initializing AI route optimizer…</div>
+  </div>
+</div>
+
+<div id="app" style="display:none;"></div>
+<div class="toast-container" id="toastContainer"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<script src="js/data/destinations.js"></script>
+<script src="js/data/itineraries.js"></script>
+<script src="js/utils/optimizer.js"></script>
+<script src="js/utils/storage.js"></script>
+<script src="js/components/tripForm.js"></script>
+<script src="js/components/itinerary.js"></script>
+<script src="js/components/routeCompare.js"></script>
+<script src="js/components/budget.js"></script>
+<script src="js/components/packing.js"></script>
+<script src="js/components/saved.js"></script>
+<script src="js/pages/app.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
